@@ -1,0 +1,2 @@
+Welcome to the Delphi_Cadastros_perguntas wiki!
+Tecnologia utilizada e o delphi berlin 10.2, todos os componentes utilizados são nativos. Banco de dados postgres versão PostgreSQL 9.6.15, objetivo do projeto e para um freela que peguei de um professor de concurso que precisa cadastrar perguntas e respostas de diversas bancas, anos, matérias, dificuldades etc; E depois gerar uma aula completa com as perguntas e respostas baseada na matéria e no assunto selecionado; O projeto deverá ser executado em rede totalmente desktop.
